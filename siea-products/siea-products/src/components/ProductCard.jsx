@@ -1,0 +1,50 @@
+import React from 'react';
+import { useLanguage } from '../contexts/LanguageContext';
+
+const ProductCard = ({ product, showBuyQuery }) => {
+  const { currentLang } = useLanguage();
+
+  // Price ranges for each product
+  const priceRanges = {
+    1: "₹7,250-8,650 per qtls", // 1121 Basmati
+    2: "₹6,100-7,050 per qtls", // 1509 Basmati
+    3: "₹7,100-8,400 per qtls", // 1401 Basmati
+    4: "₹6,900-8,200 per qtls", // Pusa Basmati
+    5: "₹6,700-7,900 per qtls", // Traditional Basmati
+    6: "₹7,300-8,700 per qtls", // 1718 Basmati
+    7: "₹6,800-8,100 per qtls", // 1885 Basmati
+    8: "₹5,200-6,100 per qtls", // Sugandha
+    9: "₹6,000-7,100 per qtls", // Sharbati
+    10: "₹5,800-6,900 per qtls", // PR-11/14
+    11: "₹5,500-6,500 per qtls", // PR-06/47
+    12: "₹5,700-6,800 per qtls", // RH-10
+    13: "₹4,900-5,800 per qtls", // Sona Masoori
+    14: "₹5,100-6,000 per qtls", // Long Grain
+    15: "₹5,400-6,400 per qtls", // IR-8
+    16: "₹5,600-6,700 per qtls", // GR-11
+    17: "₹5,200-6,100 per qtls", // Swarna
+    18: "₹6,100-7,200 per qtls", // Kalizeera
+    19: "₹5,300-6,300 per qtls"  // Ponni Rice
+  };
+
+  return (
+    <div className="product-card flex flex-col" onClick={() => showBuyQuery(product.id)}>
+      <img src={product.image} alt={product.name[currentLang]} className="h-48 w-full object-cover" />
+      <div className="p-5 flex-1 flex flex-col">
+        <h3 className="text-xl font-bold text-gold mb-1">{product.name[currentLang]}</h3>
+        <p className="text-sm text-gold mt-1 mb-2">{product.desc[currentLang]}</p>
+        <div className="mt-auto">
+          <p className="text-lg font-bold text-gold mb-1">{priceRanges[product.id]}</p>
+          <div className="flex items-center justify-between mt-2">
+            <span className="text-sm text-gold-300">{product.category}</span>
+            <button className="gold-btn px-4 py-1 text-sm">
+              View Details
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default ProductCard;

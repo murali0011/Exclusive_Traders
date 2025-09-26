@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Minimal resets/additions can go here */
+
+.brand-gradient {
+  background: linear-gradient(135deg, #1e3a8a, #22c55e);
+}

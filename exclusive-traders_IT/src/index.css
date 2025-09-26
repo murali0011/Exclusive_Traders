@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  body {
+    background-color: theme('colors.dark');
+    color: theme('colors.light');
+    line-height: 1.6;
+  }
+}
+
+@layer components {
+  .btn {
+    @apply inline-block bg-secondary text-dark py-3 px-7 rounded-full font-semibold transition-all duration-300 border-2 border-secondary shadow-neon;
+  }
+  
+  .btn:hover {
+    @apply bg-transparent text-secondary shadow-neon-hover;
+  }
+  
+  .service-card {
+    @apply bg-white/5 rounded-lg overflow-hidden transition-all duration-300 text-center p-8 border-t-4 border-secondary backdrop-blur-sm;
+  }
+  
+  .service-card:hover {
+    @apply -translate-y-2.5 shadow-neon;
+  }
+  
+  .industry-item {
+    @apply text-center p-6 rounded-lg bg-white/5 transition-all duration-300 cursor-pointer backdrop-blur-sm;
+  }
+  
+  .industry-item:hover {
+    @apply scale-105 shadow-neon;
+  }
+  
+  .product-card {
+    @apply bg-white/5 rounded-lg overflow-hidden shadow-lg transition-all duration-300 backdrop-blur-sm;
+  }
+  
+  .product-card:hover {
+    @apply -translate-y-1 shadow-neon;
+  }
+  
+  .testimonial-slide {
+    @apply p-8 bg-white/5 rounded-lg shadow-neon backdrop-blur-sm;
+  }
+  
+  .auth-form {
+    @apply max-w-lg mx-auto bg-white/5 p-8 rounded-lg shadow-neon backdrop-blur-sm;
+  }
+  
+  .text-shadow-neon {
+    text-shadow: 0 0 10px theme('colors.secondary'), 0 0 20px theme('colors.secondary');
+  }
+
+  /* Label styles for globe interaction */
+  .label {
+    position: absolute;
+    color: theme('colors.secondary');
+    font-size: 1rem;
+    font-weight: bold;
+    pointer-events: none;
+    text-shadow: 0 0 10px theme('colors.secondary'), 0 0 20px theme('colors.secondary');
+    display: none;
+    z-index: 30;
+  }
+}
+
+@layer utilities {
+  .backdrop-blur-sm {
+    backdrop-filter: blur(5px);
+  }
+}

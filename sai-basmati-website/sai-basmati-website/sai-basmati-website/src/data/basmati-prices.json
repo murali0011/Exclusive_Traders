@@ -1,0 +1,56 @@
+[
+  {
+    "variety": "1121 Basmati",
+    "grade": "Steam",
+    "price_inr": 110,
+    "moq": 5000,
+    "origin": "Punjab",
+    "harvest": "Nov 2024",
+    "stock": "High"
+  },
+  {
+    "variety": "1121 Basmati",
+    "grade": "Golden Sella",
+    "price_inr": 115,
+    "moq": 5000,
+    "origin": "Haryana",
+    "harvest": "Nov 2024",
+    "stock": "High"
+  },
+  {
+    "variety": "1121 Basmati",
+    "grade": "White Sella",
+    "price_inr": 113,
+    "moq": 5000,
+    "origin": "Uttar Pradesh",
+    "harvest": "Dec 2024",
+    "stock": "Medium"
+  },
+  {
+    "variety": "Pusa Basmati",
+    "grade": "Steam",
+    "price_inr": 96,
+    "moq": 5000,
+    "origin": "Punjab",
+    "harvest": "Dec 2024",
+    "stock": "Medium"
+  },
+  {
+    "variety": "Pusa Basmati",
+    "grade": "Golden Sella",
+    "price_inr": 100,
+    "moq": 5000,
+    "origin": "Haryana",
+    "harvest": "Dec 2024",
+    "stock": "Medium"
+  },
+  {
+    "variety": "Traditional Basmati",
+    "grade": "Raw",
+    "price_inr": 130,
+    "moq": 2000,
+    "origin": "Jammu & Kashmir",
+    "harvest": "Oct 2024",
+    "stock": "Low"
+  }
+]
